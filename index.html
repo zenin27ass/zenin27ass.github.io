@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - indra</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">indra</div>
+            <div class="nav-links">
+                <a data-section="home" class="active">Home</a>
+                <a data-section="gallery">Gallery</a>
+                <a data-section="skills">Skills</a>
+                <a data-section="contact">Contact</a>
+            </div>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+
+        <main id="main-content">
+            <!-- Home Section -->
+            <section id="home" class="content-section active">
+                <div class="hologram-container">
+                    <div class="hero-content">
+                        <h1> zenin</h1>
+                        <h2>saya  
+                            <span class="typewriter-text"></span>
+                        </h2>
+                        <p>Nama di atas adalah nama samaran saya dan nama asli saya adalah Indra Fatta z.m  seorang murid yang sedang belajar jadi developer dan disigner
+                        </p>
+                       <a href="#" class="btn">halooo</a>
+                        <div class="social-links">
+                           
+                        </div>
+                    </div>
+
+                    <div class="profile-image">
+                        <div class="profile-circle">
+                            <img src="pp.jpeg" alt="Profile">
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+             <section id="gallery" class="content-section">
+                <div class="hologram-container">
+                    <div class="projects-grid">
+                            <div class="timeline-item">
+                                <h3>Early Years</h3>
+                                <img src="ba.jpg" width="200">
+                            </div>
+                            <div class="timeline-item">
+                                <h3>Education</h3>
+                                <img src="bi.jpg" width="225">
+                            </div>
+                            <div class="timeline-item">
+                                <h3>Present</h3>
+                                <img src="bu.jpg" width="200">
+                            </div>
+                            </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="content-section">
+                <div class="hologram-container">
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3>Akademi</h3>
+                            <ul class="skill-list">
+                                <li>
+                                    IPAS
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 60%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    RPL
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 25%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    PAI
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 55%;"></div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Atletik</h3>
+                            <ul class="skill-list">
+                                <li>
+                                    LARI
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 50%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    RENANG
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 45%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    JALAN CEPAT
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 70%;"></div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Content Section -->
+            <section id="contact" class="content-section">
+                <div class="hologram-container">
+                    <div class="content-grid">
+                        <h2>contact me</h2>
+<form action="submit_form.php" method="post">
+<p><label for="name">Name </label></p>
+<p><input type="text" id="name" required></p>
+<p><label for="email">Email</label></p>
+<p><input type="email" id="email" required></p>
+<p><label for="message">Message </label></p>
+<p><textarea id="message" name="message" required></textarea></p>
+<p><button class="tombol-custom" onclick="alert('Pesan anda telah terkirim')">Send
+Message</button></p>
+</form>
+</section>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
